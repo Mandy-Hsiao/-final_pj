@@ -1,0 +1,27 @@
+﻿# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large / compressed files
+*.zip
+*.rar
+*.7z
+
+# Jupyter temporary files
+*.nbconvert.ipynb
+
+# Git lock files
+.git/index.lock
+
+.venv/
+
+.venv/
